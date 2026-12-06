@@ -1,0 +1,26 @@
+walk_id,departure_time,shoe_type,footwear_group,duration_seconds,temperature_c,notes
+1,08:00,brown boots,boots,471.36,14.00,Foot pain and bad day
+2,08:00,black cowboy boots,boots,468.30,11.00,Very cold
+3,12:00,sneakers,sneakers,420.45,17.00,
+4,10:00,black cowboy boots,boots,426.42,16.00,In a rush
+5,08:00,sneakers,sneakers,411.95,14.00,
+6,08:00,sneakers,sneakers,413.43,15.00,
+7,10:00,sneakers,sneakers,391.67,20.00,
+8,10:00,grey boots,boots,446.03,18.00,
+9,10:00,black cowboy boots,boots,443.99,18.00,
+10,08:00,brown boots,boots,431.64,14.00,
+11,08:00,sneakers,sneakers,403.62,12.00,
+12,12:00,brown boots,boots,431.24,15.00,
+13,12:00,black cowboy boots,boots,428.47,15.00,
+14,08:00,brown boots,boots,439.93,15.00,
+15,10:00,black cowboy boots,boots,444.21,19.00,
+16,10:00,brown boots,boots,413.92,16.00,
+17,10:00,brown boots,boots,437.72,16.00,
+18,08:00,brown boots,boots,447.16,15.00,
+19,08:00,sneakers,sneakers,399.16,18.00,
+20,10:00,grey boots,boots,445.93,14.00,
+21,08:00,brown boots,boots,419.66,10.00,
+22,10:00,black cowboy boots,boots,407.70,8.00,
+23,08:00,black cowboy boots,boots,464.59,9.00,
+24,10:00,sneakers,sneakers,405.71,10.00,
+25,10:00,sneakers,sneakers,400.60,11.00,
