@@ -83,22 +83,15 @@ plt.close(fig)
 
 # PS07, scatter plot of projected points: colour individual observations by group.
 group_colors = {"sneakers": "#07586c", "boots": "#8d402c"}
-observed = walks[~estimated_temperature]
-estimated = walks[estimated_temperature]
-
 fig, ax = plt.subplots(figsize=(6, 4))
-sns.scatterplot(data=observed, x="temperature_c", y="duration_seconds", hue="footwear_group",
+sns.scatterplot(data=walks, x="temperature_c", y="duration_seconds", hue="footwear_group",
                 style="footwear_group", hue_order=["sneakers", "boots"],
                 markers={"sneakers": "o", "boots": "^"}, palette=group_colors, s=60, ax=ax)
-# Project-specific: the imputed temperature has its own marker and legend entry.
-ax.scatter(estimated["temperature_c"], estimated["duration_seconds"], marker="D", s=68,
-           facecolors="none", edgecolors="#8d402c", linewidths=1.5,
-           label="Boots (estimated temperature)")
 ax.set(xlabel="Temperature (°C)", ylabel="Walk duration (min:sec)", ylim=(385, 485))
 ax.set_xticks(range(8, 21, 2))
 ax.set_yticks(range(390, 481, 15))
 ax.yaxis.set_major_formatter(FuncFormatter(format_time))
-ax.legend(loc="upper center", bbox_to_anchor=(.5, 1.14), ncol=3, fontsize=9, frameon=False)
+ax.legend(loc="upper center", bbox_to_anchor=(.5, 1.14), ncol=2, fontsize=9, frameon=False)
 sns.despine()
 fig.tight_layout()
 fig.savefig(figures / "temperature_scatter.png", dpi=300)
