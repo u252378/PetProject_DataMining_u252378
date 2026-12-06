@@ -17,11 +17,10 @@ The script recreates the cleaned CSV and both figures. It also prints the count,
 
 | File | Contents |
 | --- | --- |
-| `data/walks_raw.csv` | Transcribed stopwatch log. The first walk has a blank temperature. |
 | `data/walks_clean.csv` | Standardized shoe names, durations in seconds and the filled temperature. |
 | `code_for_plots.py` | Data cleaning and figure generation, with practice references beside the relevant code. |
 | `figures/footwear_boxplot.png` | Walking times for sneakers, black cowboy boots, brown boots and grey boots. |
-| `figures/temperature_scatter.png` | Temperature and walking time by broad shoe group. The open diamond marks the estimated reading. |
+| `figures/temperature_scatter.png` | Temperature and walking time by broad shoe group. |
 
 ## Cleaning decisions
 
