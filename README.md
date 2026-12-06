@@ -1,6 +1,6 @@
-# My Morning Walk to the Metro
+# My Morning Walk to the Metro - The Odyssey
 
-Data Mining personal project by Anna Vargas Castillo. I timed 25 walks from my flat to the same metro entrance to see how long I took in different shoes and whether the times varied with temperature.
+2026 Data Mining personal project by Anna Vargas Castillo. I timed 25 walks from my flat to the same metro entrance to see how long I took in different shoes and whether the times varied with temperature.
 
 ## Run the analysis
 
@@ -39,4 +39,4 @@ The script recreates the cleaned CSV and both figures. It also prints the count,
 
 ## Generative AI
 
-I recorded the walks. I used ChatGPT to help organize the repository, adapt the class plotting patterns, write the cleaning and plotting script, and document the missing temperature estimate.
+I recorded the walks. I used ChatGPT to help organize the repository, adapt the class plotting patterns, write the cleaning and plotting script.
