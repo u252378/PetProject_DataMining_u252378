@@ -18,10 +18,10 @@ The script reads the supplied cleaned CSV and recreates both figures. It also pr
 
 | File | Contents |
 | --- | --- |
-| `data/walks_clean.csv` | Standardized shoe names, durations in seconds and the filled temperature. |
+| `walks_clean.csv` | Standardized shoe names, durations in seconds and the filled temperature. |
 | `code_for_plots.py` | Data cleaning and figure generation, with practice references beside the relevant code. |
-| `figures/footwear_boxplot.png` | Walking times for sneakers, black cowboy boots, brown boots and grey boots. |
-| `figures/temperature_scatter.png` | Temperature and walking time by broad shoe group. |
+| `footwear_boxplot.png` | Walking times for sneakers, black cowboy boots, brown boots and grey boots. |
+| `temperature_scatter.png` | Temperature and walking time by broad shoe group. |
 
 ## Cleaning decisions
 
