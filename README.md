@@ -13,7 +13,8 @@ python -m pip install -r requirements.txt
 python code_for_plots.py
 ```
 
-The script recreates the cleaned CSV and both figures. It also prints the count, mean and median walking times for each shoe type.
+The script reads the supplied cleaned CSV and recreates both figures. It also prints the count, mean and median walking times for each shoe type.
+
 
 | File | Contents |
 | --- | --- |
@@ -25,7 +26,7 @@ The script recreates the cleaned CSV and both figures. It also prints the count,
 ## Cleaning decisions
 
 - White sneakers are grouped with sneakers. Grey boots and grey heeled boots are grouped as grey boots. Walk 4 was confirmed to be in black cowboy boots.
-- The first walk, at 08:00, is missing its temperature. Its replacement of 14 °C is the median of the ten other observed 08:00 temperatures. The script identifies the estimate from the blank value in the raw CSV and marks it separately in the scatter plot.
+- The first walk, at 08:00, is missing its temperature. Its replacement of 14 °C is the median of the ten other observed 08:00 temperatures. The scatter plot includes this walk in the boots group.
 - Walk IDs preserve recording order. The repository excludes exact calendar dates and route endpoints. Blank notes mean no note was recorded.
 
 ## Class practices used
